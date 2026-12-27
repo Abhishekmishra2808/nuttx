@@ -2206,6 +2206,10 @@ that store and enforce file permissions.
   nsh> echo secret > /tmp/secret
   nsh> mkdir /tmp/private
   nsh> ls -l /tmp
+
+.. _cmdumount:
+
+``umount`` Unmount a File System
 ================================
 
 **Command Syntax**::
